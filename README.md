@@ -1,3 +1,26 @@
+<!-- cover-section:start -->
+<p align="center"><img src="docs/cover.png" alt="متجر إلكتروني عربي — Arabic E-Commerce Store" width="100%"></p>
+
+## متجر إلكتروني عربي — Arabic E-Commerce Store
+
+متجر إلكتروني عربي RTL كامل بواجهة داكنة، يعمل دون إنترنت على أي جهاز.
+
+### المشكلة
+متاجر تبيع بلا مخزون أو تخصم جزئياً عند فشل الطلب فتخسر ثقة العميل.
+
+### الحل
+إتمام طلب ذري: فحص مخزون وخصم وإنشاء طلب في معاملة واحدة، ودورة حالة طلب (جديد، مؤكد، مشحون، مُسلّم) والإلغاء يعيد المخزون.
+
+### أمثلة ومميزات
+- كتالوج بالتصنيفات والمخزون، حسابات Decimal دقيقة، حماية HTML escaping.
+
+**التقنيات:** Python قياسي + SQLite، JSON API، RTL داكن.
+
+> Complete Arabic RTL mini e-commerce store: catalog with categories and stock, atomic checkout (stock check + deduction + order in one transaction), full order lifecycle, cancellation restores stock.
+
+---
+<!-- cover-section:end -->
+
 # متجر إلكتروني عربي خفيف | Arabic Mini E-Commerce Store
 
 متجر إلكتروني عربي RTL كامل في ملف Python واحد، بلا أي مكتبات خارجية
