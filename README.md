@@ -21,6 +21,9 @@
 ---
 <!-- cover-section:end -->
 
+**ديمو حي | Live demo:** https://alrfide.github.io/arabic-ecommerce-store/ (بيانات تجريبية فقط)
+
+
 # متجر إلكتروني عربي خفيف | Arabic Mini E-Commerce Store
 
 متجر إلكتروني عربي RTL كامل في ملف Python واحد، بلا أي مكتبات خارجية
