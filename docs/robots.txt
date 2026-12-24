@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alrfide.github.io/arabic-ecommerce-store/sitemap.xml
