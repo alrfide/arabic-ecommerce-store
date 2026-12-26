@@ -3,6 +3,8 @@
 
 ## متجر إلكتروني عربي — Arabic E-Commerce Store
 
+**▶ Live demo:** https://alrfide.github.io/arabic-ecommerce-store/  ·  **Hire me:** https://contra.com/abdulaleem_alrfide_gvhbctkn
+
 متجر إلكتروني عربي RTL كامل بواجهة داكنة، يعمل دون إنترنت على أي جهاز.
 
 ### المشكلة
